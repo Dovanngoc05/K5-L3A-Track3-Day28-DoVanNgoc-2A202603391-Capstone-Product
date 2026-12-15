@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Đỗ Văn Ngọc
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): DOVANNGOC
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Đỗ Văn Ngọc | 2A202603391 | P1, P2, P3, P4, P5 | Thực hiện toàn bộ CP0–CP6 và phần mở rộng |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |

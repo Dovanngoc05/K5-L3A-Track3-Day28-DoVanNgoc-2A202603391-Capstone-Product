@@ -1,0 +1,48 @@
+{
+  "matrix": {
+    "giong_noi": {
+      "normal": {
+        "pass": 1,
+        "total": 1
+      },
+      "missing": {
+        "pass": 1,
+        "total": 1
+      },
+      "poison": {
+        "pass": 1,
+        "total": 1
+      }
+    },
+    "anh_phieu": {
+      "normal": {
+        "pass": 1,
+        "total": 1
+      },
+      "missing": {
+        "pass": 1,
+        "total": 1
+      },
+      "poison": {
+        "pass": 1,
+        "total": 1
+      }
+    },
+    "tri_thuc": {
+      "normal": {
+        "pass": 1,
+        "total": 1
+      },
+      "missing": {
+        "pass": 1,
+        "total": 1
+      },
+      "poison": {
+        "pass": 1,
+        "total": 1
+      }
+    }
+  },
+  "all_pass": true,
+  "failing": []
+}

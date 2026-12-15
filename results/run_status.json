@@ -1,0 +1,26 @@
+{
+  "team": "DOVANNGOC",
+  "manifest_sha256": "a7f099508bb271aef2a1d7f52c25263855523fb74fc1d64d7e57f13df45de9e5",
+  "manifest_frozen": "a7f099508bb271aef2a1d7f52c25263855523fb74fc1d64d7e57f13df45de9e5",
+  "steps": {
+    "CP1 contracts": "ok",
+    "CP2 full chain": "ok",
+    "CP3 attribution": "ok",
+    "CP4 compare": "ok",
+    "CP5 readiness": "ok"
+  },
+  "code_sha256": {
+    "__init__.py": "0e1448b337600c1eb02bea2898aefdfcf32f60c56456be637cbe3d7e7446c919",
+    "attribution.py": "96ad4bb777bf152e961cccef885a408a68f510509ddf14b38680d37cfd65e870",
+    "compare.py": "5dc2c6b9a009d7d5616db76ac1028060b2289dd71d5f075e7122dbd23e403aef",
+    "contracts.py": "3dbbfdb23693177115cf609d950e29550243b02ea1a96cfaff2e003b9b13b373",
+    "full_chain.py": "513128cca74329ed81589959de98b011441ab3be58a128d79cc9e43142a84355",
+    "readiness.py": "a252ed3b335bd025f3877187ff73445df26095fd7bb494b18ade093e5efb53a4",
+    "act.py": "a9255ad81b71c12b96886185ef2e6808fd56aa371d93806c35303bae22cc4bb9",
+    "decide.py": "a88c4ac95d58fc60756befc7a341218a838740b729dcf996161a885c6ad7823e",
+    "knowledge.py": "45d554a6f06077a74f73524c1ebadcf08d646df3f85a2443fddd15cc397ab5d4",
+    "memory.py": "1b036cf47c51ffe09e6965b8bf3ffeb7557495ea60efe56e086937d99e82298d",
+    "receipt.py": "a06c712b4c1b863b0e50aaad5b4d1361e65b737e40d32e926a9192d0205319a9",
+    "voice.py": "d292eaf0c47b8ece2e7077c7e68e39207ef031ac493a6e87a1abf12ffccce52a"
+  }
+}
